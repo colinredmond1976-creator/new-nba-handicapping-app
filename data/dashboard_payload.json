@@ -10,12 +10,12 @@
   },
   "summary": {
     "total_picks": 976,
-    "wins": 581,
-    "losses": 302,
+    "wins": 586,
+    "losses": 305,
     "pushes": 0,
-    "win_rate": 0.6579841449603624,
-    "net_units": 101.59781016979859,
-    "roi_pct": 11.505980766681608
+    "win_rate": 0.6576879910213244,
+    "net_units": 101.06942871852857,
+    "roi_pct": 11.343370226546416
   },
   "todays_cards": [
     {
@@ -19281,12 +19281,12 @@
       "implied_prob": 0.39215686274509803,
       "model_prob": 0.5486725663716814,
       "edge": 0.15651570362658335,
-      "status": "PENDING",
+      "status": "LOST",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 2,
+      "nba_outcome": "LOST",
+      "nba_source_url": "https://www.nba.com/game/0022600068/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19303,12 +19303,12 @@
       "implied_prob": 0.6875,
       "model_prob": 0.6456256921373201,
       "edge": -0.04187430786267987,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 1,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/0022600068/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19325,12 +19325,12 @@
       "implied_prob": 0.6825396825396826,
       "model_prob": 0.6395881006864989,
       "edge": -0.04295158185318371,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 0,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/0022600068/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19347,12 +19347,12 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "LOST",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 2,
+      "nba_outcome": "LOST",
+      "nba_source_url": "https://www.nba.com/game/0022600068/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19369,12 +19369,12 @@
       "implied_prob": 0.6610169491525424,
       "model_prob": 0.6182465221611129,
       "edge": -0.04277042699142952,
-      "status": "PENDING",
+      "status": "LOST",
       "tank01_actual": null,
       "bref_actual": 3.0,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 3,
+      "nba_outcome": "LOST",
+      "nba_source_url": "https://www.nba.com/game/0022600067/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19391,12 +19391,12 @@
       "implied_prob": 0.6610169491525424,
       "model_prob": 0.6182465221611129,
       "edge": -0.04277042699142952,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": 2.0,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 2,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/0022600067/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19413,12 +19413,12 @@
       "implied_prob": 0.6610169491525424,
       "model_prob": 0.6182465221611129,
       "edge": -0.04277042699142952,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": 1.0,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 1,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/0022600067/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -19435,12 +19435,12 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": 1.0,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 1,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/0022600067/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -20557,13 +20557,13 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
-      "verification_status": "DISCREPANCY"
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600297/box-score",
+      "verification_status": "UNVERIFIED"
     },
     {
       "leg_id": "f93b05ed-4a3d-557b-a636-0724d736b1de",
@@ -20601,13 +20601,13 @@
       "implied_prob": 0.574468085106383,
       "model_prob": 0.6035428089413749,
       "edge": 0.029074723834991878,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
-      "verification_status": "DISCREPANCY"
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600301/box-score",
+      "verification_status": "UNVERIFIED"
     },
     {
       "leg_id": "33355fb6-0752-503f-a8b1-e43a3de60d20",
@@ -21261,13 +21261,13 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
-      "verification_status": "DISCREPANCY"
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600311/box-score",
+      "verification_status": "UNVERIFIED"
     },
     {
       "leg_id": "c476e51c-dd7d-5fd3-99b0-27f532d5cc17",
