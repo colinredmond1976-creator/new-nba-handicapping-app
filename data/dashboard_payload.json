@@ -20901,8 +20901,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600298/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -22287,8 +22287,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/den-vs-det-0022600313/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -24003,8 +24003,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600335/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -24399,8 +24399,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://statsdmz.nba.com/pdfs/20261202/20261202_TORSAS.pdf#page=1",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -24967,13 +24967,13 @@
       "implied_prob": 0.425531914893617,
       "model_prob": 0.5688073394495413,
       "edge": 0.1432754245559243,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
-      "verification_status": "DISCREPANCY"
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://statsdmz.nba.com/pdfs/20261205/20261205_MEMPOR.pdf#page=1",
+      "verification_status": "UNVERIFIED"
     },
     {
       "leg_id": "60d223cd-16ca-5970-8830-cca479eddbba",
@@ -25103,8 +25103,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/lac-vs-min-0022601209/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
