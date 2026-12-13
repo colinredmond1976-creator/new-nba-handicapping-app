@@ -10,12 +10,12 @@
   },
   "summary": {
     "total_picks": 1244,
-    "wins": 753,
-    "losses": 394,
+    "wins": 756,
+    "losses": 395,
     "pushes": 0,
-    "win_rate": 0.6564952048823016,
-    "net_units": 145.3975998960213,
-    "roi_pct": 12.676338264692353
+    "win_rate": 0.6568201563857515,
+    "net_units": 146.75214535056676,
+    "roi_pct": 12.749969187712143
   },
   "todays_cards": [
     {
@@ -26664,12 +26664,12 @@
       "implied_prob": 0.4166666666666667,
       "model_prob": 0.5636363636363636,
       "edge": 0.14696969696969692,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 0,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -26686,12 +26686,12 @@
       "implied_prob": 0.6666666666666666,
       "model_prob": 0.625,
       "edge": -0.04166666666666663,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 1,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -26708,12 +26708,12 @@
       "implied_prob": 0.6875,
       "model_prob": 0.632183908045977,
       "edge": -0.05531609195402298,
-      "status": "PENDING",
+      "status": "WON",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 0,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -26730,12 +26730,12 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6161482461945731,
       "edge": -0.039024167598530335,
-      "status": "PENDING",
+      "status": "LOST",
       "tank01_actual": null,
       "bref_actual": null,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 0,
+      "nba_outcome": "LOST",
+      "nba_source_url": "https://www.nba.com/game/sas-vs-bos-0062600001/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
