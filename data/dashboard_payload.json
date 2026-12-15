@@ -25312,8 +25312,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022601223/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -27226,8 +27226,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600351/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -28216,8 +28216,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/0022600362/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
