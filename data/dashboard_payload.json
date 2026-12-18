@@ -29255,12 +29255,12 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/lal-vs-min-0022600380/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -29387,12 +29387,12 @@
       "implied_prob": 0.6825396825396826,
       "model_prob": 0.6395881006864989,
       "edge": -0.04295158185318371,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/mil-vs-hou-0022600379/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
