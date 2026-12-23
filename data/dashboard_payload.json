@@ -32113,12 +32113,12 @@
       "implied_prob": 0.6551724137931034,
       "model_prob": 0.6112600536193029,
       "edge": -0.04391236017380051,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/orl-vs-bkn-0022600388/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -32201,12 +32201,12 @@
       "implied_prob": 0.574468085106383,
       "model_prob": 0.6403978576893651,
       "edge": 0.06592977258298205,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/phx-vs-mil-0022600392/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -33037,12 +33037,12 @@
       "implied_prob": 0.4,
       "model_prob": 0.5454545454545454,
       "edge": 0.1454545454545454,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/hou-vs-tor-0022600401/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
@@ -33697,12 +33697,12 @@
       "implied_prob": 0.40816326530612246,
       "model_prob": 0.5585585585585586,
       "edge": 0.15039529325243617,
-      "status": "PENDING",
+      "status": "VOID",
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/dal-vs-gsw-0022600422/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
