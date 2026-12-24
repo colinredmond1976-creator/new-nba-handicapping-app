@@ -30353,8 +30353,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/lac-vs-mia-0022600385/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -32003,8 +32003,8 @@
       "tank01_actual": null,
       "bref_actual": null,
       "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_outcome": "VOID",
+      "nba_source_url": "https://www.nba.com/game/sac-vs-mia-0022600404/box-score",
       "verification_status": "UNVERIFIED"
     },
     {
@@ -33564,9 +33564,9 @@
       "status": "WON",
       "tank01_actual": 9.0,
       "bref_actual": 8.0,
-      "nba_actual": null,
-      "nba_outcome": null,
-      "nba_source_url": null,
+      "nba_actual": 8.0,
+      "nba_outcome": "WON",
+      "nba_source_url": "https://www.nba.com/game/sas-vs-bkn-0022600427/box-score",
       "verification_status": "DISCREPANCY"
     },
     {
